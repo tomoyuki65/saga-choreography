@@ -1,0 +1,4 @@
+.DS_Store
+.env
+/microservices-a/tmp
+/microservices-b/tmp
