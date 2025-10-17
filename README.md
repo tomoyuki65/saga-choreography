@@ -18,7 +18,7 @@ docker compose up -d
 ```  
   
 ### 2. EMQXのダッジュボード画面
-ブラウザで「http://localhost:18083」を開く
+ブラウザで「http://localhost:18083 」を開く
   
 > ※ログイン用のID「admin」、初期パスワード「public」
   
