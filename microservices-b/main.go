@@ -138,30 +138,6 @@ func main() {
 			
 			return echo.NewHTTPError(http.StatusInternalServerError, msg)
 		}
-
-		// if flag {
-		// 	// ログ出力
-		// 	msg := "サービスBを実行しました！"
-		// 	fmt.Printf("%s [event:%s, text:%s, timestamp:%s] \n", msg, p.Event, p.Text, p.Timestamp)
-
-		// 	// レスポンス結果の設定
-		// 	res := map[string]string{
-		// 		"message": msg,
-		// 	}
-
-		// 	return c.JSON(http.StatusOK, res)
-		// } else {
-		// 	// ログ出力
-		// 	msg := "サービスBでエラーが発生しました！"
-		// 	fmt.Printf("%s [event:%s, text:%s, timestamp:%s] \n", msg, p.Event, p.Text, p.Timestamp)
-			
-		// 	// レスポンス結果の設定
-		// 	res := map[string]string{
-		// 		"message": msg,
-		// 	}
-		
-		// 	return c.JSON(http.StatusInternalServerError, res)
-		// }
 	})
 
 	e.Logger.Fatal(e.Start(":8082"))
